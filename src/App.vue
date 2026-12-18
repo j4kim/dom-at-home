@@ -1,5 +1,5 @@
 <template>
-  <div id="app" v-fuzz="$store" style="cursor:hide">
+  <div id="app" v-fuzz="$store" style="cursor:none">
     <modal
       v-if="$store.state.startModalShown"
       :button="$store.getters.startButtonContent"
